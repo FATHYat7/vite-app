@@ -1,0 +1,23 @@
+/* .test{
+    background-color: #1ABC9C;
+    color: #fff;
+    padding: 10px;} 
+     */
+
+
+
+     .headerSection {
+  background-color: #1abc9c; /* نفس لون الخلفية */
+  min-height: 100vh;
+  text-align: center;
+}
+
+.line {
+  width: 80px;
+  height: 4px;
+  background-color: white;
+}
+
+.avatar {
+  width: 150px;
+}
